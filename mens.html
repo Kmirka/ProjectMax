@@ -3,9 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rully - Магазин одягу</title>
+    <title>Rully - Чоловічий одяг</title>
     <link rel="stylesheet" href="./style.css">
-    <link rel="stylesheet" href=".mens.js">
 </head>
 <body>
 
@@ -14,7 +13,8 @@
         <h1>Rully</h1>
         <nav>
             <ul>
-                <li><a href="mens.html">Чоловічий одяг</a></li>
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="mens.html" class="active">Чоловічий одяг</a></li>
                 <li><a href="womens.html">Жіночий одяг</a></li>
                 <li><a href="accessories.html">Аксесуари</a></li>
                 <li><a href="new.html">Новинки</a></li>
@@ -24,8 +24,41 @@
         </nav>
     </header>
 
-    
+    <!-- Нижній чоловічий одяг -->
+    <section class="clothes-section">
+        <h2>Нижній чоловічий одяг</h2>
+        <div class="clothes-grid">
 
-    <script src="main.js"></script>
+            <div class="item">
+                <img src="images/jeans1.jpg" alt="Джинси класичні">
+                <h3>Джинси класичні</h3>
+                <p>Стильні сині джинси з еластичної тканини.</p>
+                <span class="price">₴1 200</span>
+            </div>
+
+            <div class="item">
+                <img src="images/shorts1.jpg" alt="Шорти літні">
+                <h3>Шорти літні</h3>
+                <p>Легкі та зручні для спекотних днів.</p>
+                <span class="price">₴850</span>
+            </div>
+
+            <div class="item">
+                <img src="images/pants1.jpg" alt="Брюки карго">
+                <h3>Брюки карго</h3>
+                <p>Зручні штани з великими кишенями, ідеальні для подорожей.</p>
+                <span class="price">₴1 400</span>
+            </div>
+
+        </div>
+
+        <!-- Кнопка переходу -->
+        <div class="btn-container">
+            <button class="btn" onclick="window.location.href='mens_top.html'">
+                Перейти до верхнього одягу
+            </button>
+        </div>
+    </section>
+
 </body>
 </html>
